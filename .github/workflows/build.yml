@@ -17,7 +17,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - name: Instalar dependencias
-        run: npm install
+        run: npm install && npx expo install expo-asset
       - name: Prebuild
         run: npx expo prebuild --platform android --no-install
       - name: Compilar APK
